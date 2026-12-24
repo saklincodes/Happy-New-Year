@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="A soft, cute, dreamy Happy New Year 2027 digital wish crafted with love by SaklinCodes Gifts.">
+  <meta name="theme-color" content="#fff2f7">
+  <meta property="og:title" content="Happy New Year 2027 — SaklinCodes Gifts">
+  <meta property="og:description" content="Our cutest photos, funniest chats, a heartfelt letter, and a dreamy 2027 New Year wish.">
+  <meta property="og:type" content="website">
+  <title>Happy New Year 2027 — SaklinCodes Gifts</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="preload" as="image" href="assets/cover.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <noscript>
+    <p style="padding:2rem;text-align:center;font-family:sans-serif;color:#3c2230;background:#fff2f7;">
+      Happy New Year 2027! Please enable JavaScript to open your interactive wish gift from SaklinCodes Gifts.
+    </p>
+  </noscript>
+  <!-- Soft Pastel Cloud Background + Cute Kawaii Decor (Screens 1-3 only) -->
+  <div class="pastel-bg" aria-hidden="true">
+    <div class="cloud c-pink"></div>
+    <div class="cloud c-lavender"></div>
+    <div class="cloud c-peach"></div>
+    <div class="gingham-wash"></div>
+    <div class="paper-dots"></div>
+
+    <!-- Cute Floating Pastel Charms (Pure lightweight SVG, hidden on Finale) -->
+    <div class="kawaii-decor">
+      <svg class="kd kd-cloud-tl" viewBox="0 0 140 68" fill="none">
+        <path d="M24 58 H118 A20 20 0 0 0 112 20 A28 28 0 0 0 64 14 A22 22 0 0 0 28 30 A16 16 0 0 0 24 58Z" fill="#ffffff" fill-opacity="0.82"/>
+        <circle cx="52" cy="36" r="2.2" fill="#e89cb8"/>
+        <circle cx="72" cy="36" r="2.2" fill="#e89cb8"/>
+        <path d="M59 41 Q62 45 65 41" stroke="#e89cb8" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+
+      <svg class="kd kd-cloud-br" viewBox="0 0 150 72" fill="none">
+        <path d="M24 60 H126 A20 20 0 0 0 120 22 A30 30 0 0 0 68 14 A24 24 0 0 0 30 32 A16 16 0 0 0 24 60Z" fill="#ffffff" fill-opacity="0.78"/>
+        <circle cx="62" cy="39" r="2.2" fill="#b79ae8"/>
+        <circle cx="82" cy="39" r="2.2" fill="#b79ae8"/>
+        <path d="M69 44 Q72 47 75 44" stroke="#b79ae8" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+
+      <svg class="kd kd-bow-tr" viewBox="0 0 68 44" fill="none">
+        <path d="M34 22 C24 6, 6 6, 8 22 C10 38, 24 34, 34 22Z" fill="#ffb8d6" fill-opacity="0.78" stroke="#ffffff" stroke-width="2.2"/>
+        <path d="M34 22 C44 6, 62 6, 60 22 C58 38, 44 34, 34 22Z" fill="#ffb8d6" fill-opacity="0.78" stroke="#ffffff" stroke-width="2.2"/>
+        <circle cx="34" cy="22" r="6" fill="#ffd9e9" stroke="#ffffff" stroke-width="2"/>
+      </svg>
+
+      <svg class="kd kd-hearts-bl" viewBox="0 0 64 64" fill="none">
+        <path d="M22 44 C10 35, 8 24, 16 20 C21 17, 25 22, 26 25 C28 21, 34 19, 37 25 C40 31, 32 39, 22 44Z" fill="#ffa3c8" fill-opacity="0.68"/>
+        <path d="M46 28 C41 24, 40 19, 44 17 C46 16, 48 18, 49 20 C50 18, 53 17, 54 20 C55 23, 51 26, 46 28Z" fill="#ffc98e" fill-opacity="0.78"/>
+      </svg>
+
+      <span class="kd kd-sparkle ks1">&#10022;</span>
+      <span class="kd kd-sparkle ks2">&#10022;</span>
+      <span class="kd kd-sparkle ks3">&hearts;</span>
+      <span class="kd kd-sparkle ks4">&#10022;</span>
+      <span class="kd kd-sparkle ks5">&hearts;</span>
+
+      <!-- Soft scalloped cloud lace border along bottom edge -->
+      <svg class="kd-bottom-clouds" viewBox="0 0 1440 90" preserveAspectRatio="none" fill="none">
+        <path d="M0 90 V52 Q60 18 120 50 Q180 12 250 48 Q320 20 390 50 Q460 14 540 48 Q610 18 690 50 Q760 10 840 48 Q910 22 980 50 Q1050 14 1130 48 Q1210 18 1290 48 Q1370 14 1440 46 V90Z" fill="#ffffff" fill-opacity="0.58"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Live Canvas: Drifting Sakura Petals + Pastel Fireworks & Hearts -->
+  <canvas id="fx-canvas" aria-hidden="true"></canvas>
+
+  <!-- Pure 4-Screen Emotional Wish Stage -->
+  <main class="wish-stage" id="wish-stage">
+
+    <!-- Screen 1: Bespoke Handmade Pastel Postcard Cover -->
+    <section id="s1-cover" class="screen is-active" data-index="0" aria-labelledby="cover-heading">
+      <div class="screen-inner postcard-scene">
+        <!-- Subtle real photos peeking behind the postcard like keepsakes tucked inside -->
+        <div class="peek-card peek-left" aria-hidden="true">
+          <img src="assets/memory-coffee.jpg" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="peek-card peek-right" aria-hidden="true">
+          <img src="assets/memory-sunset.jpg" alt="" loading="lazy" decoding="async">
+        </div>
+
+        <!-- Unique Keepsake Postcard -->
+        <article class="keepsake-postcard">
+          <span class="washi-tape" aria-hidden="true"></span>
+
+          <!-- Cute Postage Stamp & Postmark Ring -->
+          <div class="postmark-group" aria-hidden="true">
+            <span class="postmark-ring">
+              <span>DEC 31</span>
+              <strong>2027</strong>
+              <span>LOVE</span>
+            </span>
+            <span class="postage-stamp">
+              <span class="stamp-heart">&hearts;</span>
+              <small>AIR MAIL</small>
+            </span>
+          </div>
+
+          <div class="postcard-left">
+            <figure class="postcard-photo-frame">
+              <img id="cover-photo" src="assets/cover.jpg" alt="Saklin and Hayati beneath the crescent moon" fetchpriority="high" decoding="async">
+              <figcaption id="cover-caption">My favorite smile of 2026</figcaption>
+            </figure>
+            <span class="charm-tag" aria-hidden="true">for you &hearts;</span>
+          </div>
+
+          <div class="postcard-divider" aria-hidden="true"></div>
+
+          <div class="postcard-right">
+            <p class="kawaii-pill">
+              <span id="from-name">Saklin</span>
+              <span class="pill-heart" aria-hidden="true">&hearts;</span>
+              <span id="to-name">Hayati 🥀🤍</span>
+            </p>
+
+            <h1 id="cover-heading" class="hero-title postcard-title">
+              <span id="cover-headline">Happy New Year 2027,</span><br>
+              <span class="berry-grad">My Favorite Person</span>
+            </h1>
+
+            <p class="postcard-note" id="cover-subtext">
+              A tiny pastel corner filled with our cutest photos, funniest chats, and one heartfelt wish just for you.
+            </p>
+
+            <div class="postcard-footer">
+              <button type="button" class="btn btn-pink" id="btn-start">
+                <span>Open Our Moments</span>
+                <span aria-hidden="true">&hearts;</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Screen 2: Cute Photos & Funny WhatsApp Chats -->
+    <section id="s2-memories" class="screen" data-index="1" aria-labelledby="mem-heading" hidden>
+      <div class="screen-inner memories-layout">
+        <div class="screen-head">
+          <p class="kawaii-pill">our 2026 recap &#10022;</p>
+          <h2 id="mem-heading" class="section-title">Cute Moments &amp; <span class="berry-grad">Silly Laughs</span></h2>
+
+          <div class="cute-toggle" role="tablist" aria-label="Switch between photos and funny chats">
+            <button type="button" class="toggle-btn is-active" role="tab" aria-selected="true" id="tab-photos">
+              Cute Photos <span class="t-count" id="photo-count">5</span>
+            </button>
+            <button type="button" class="toggle-btn" role="tab" aria-selected="false" id="tab-chats">
+              Funny Chats <span class="t-count" id="chat-count">3</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Tab Panel A: Clean Pastel Polaroid Grid -->
+        <div class="memories-grid" id="panel-photos" role="tabpanel" aria-labelledby="tab-photos"></div>
+
+        <!-- Tab Panel B: Authentic WhatsApp Screenshots -->
+        <div class="chats-grid" id="panel-chats" role="tabpanel" aria-labelledby="tab-chats" hidden></div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn-cream" id="btn-back-cover">
+            <span aria-hidden="true">&larr;</span>
+            <span>Back</span>
+          </button>
+          <button type="button" class="btn btn-pink" id="btn-to-letter">
+            <span>Read My Letter</span>
+            <span aria-hidden="true">&#9993;</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screen 3: Emotional Blush-Cream Love Letter -->
+    <section id="s3-letter" class="screen" data-index="2" aria-labelledby="letter-heading" hidden>
+      <div class="screen-inner letter-layout">
+        <div class="screen-head">
+          <p class="kawaii-pill">just for you &hearts;</p>
+          <h2 id="letter-heading" class="section-title">A Little <span class="berry-grad">Love Letter</span></h2>
+          <p class="body-copy">Tap the golden heart seal to open it softly.</p>
+        </div>
+
+        <div class="envelope-wrap" id="envelope-wrap">
+          <div class="env-back" aria-hidden="true"></div>
+
+          <article class="env-letter" id="env-letter" aria-hidden="true">
+            <p class="letter-hi" id="letter-hi">My dearest Hayati 🥀🤍,</p>
+            <div class="letter-lines" id="letter-lines"></div>
+            <div class="letter-foot">
+              <p class="letter-closing" id="letter-closing">Always yours,</p>
+              <p class="letter-sign" id="letter-sign">Saklin &hearts;</p>
+            </div>
+          </article>
+
+          <div class="env-front" aria-hidden="true">
+            <span class="env-stamp">2027</span>
+            <div class="env-addr">
+              <small>To</small>
+              <strong id="env-to">Hayati 🥀🤍</strong>
+              <small>From <span id="env-from">Saklin</span></small>
+            </div>
+          </div>
+
+          <div class="env-flap" aria-hidden="true"></div>
+
+          <button
+            type="button"
+            class="seal-btn"
+            id="btn-seal"
+            aria-expanded="false"
+            aria-controls="env-letter"
+            aria-label="Tap the heart seal to open the letter"
+          >
+            <span class="seal-halo" aria-hidden="true"></span>
+            <span class="seal-coin" aria-hidden="true">&hearts;</span>
+          </button>
+        </div>
+
+        <p class="tap-cue" id="env-cue">Tap the golden heart to open &#10022;</p>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn-cream" id="btn-back-memories">
+            <span aria-hidden="true">&larr;</span>
+            <span>Memories</span>
+          </button>
+          <button type="button" class="btn btn-pink" id="btn-to-finale">
+            <span>See 2027 Wish</span>
+            <span aria-hidden="true">&#10022;</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screen 4: Soft Pastel-Twilight 2027 Fireworks Finale -->
+    <section id="s4-finale" class="screen screen-finale" data-index="3" aria-labelledby="finale-heading" hidden>
+      <!-- Dreamy Crescent Moon -->
+      <div class="pastel-moon" aria-hidden="true">
+        <svg viewBox="0 0 110 110" width="94" height="94" fill="none">
+          <defs>
+            <radialGradient id="pmHalo" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#fff7de" stop-opacity="0.6"/>
+              <stop offset="60%" stop-color="#ffd2e6" stop-opacity="0.18"/>
+              <stop offset="100%" stop-color="#2c1d42" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <circle cx="55" cy="55" r="52" fill="url(#pmHalo)"/>
+          <path d="M62 22C43.2 22 28 37.2 28 56C28 74.8 43.2 90 62 90C51 85.4 43 71.8 43 56C43 40.2 51 26.6 62 22Z" fill="#fff6d6"/>
+          <path d="M78 33L79.5 37.5L84 39L79.5 40.5L78 45L76.5 40.5L72 39L76.5 37.5L78 33Z" fill="#fff9e8"/>
+        </svg>
+      </div>
+
+      <!-- Wide Desktop Floating Side Memories -->
+      <figure class="side-polaroid sp-left" aria-hidden="true">
+        <img src="assets/memory-stars.jpg" alt="" loading="lazy" decoding="async">
+        <figcaption>Starry Rooftop</figcaption>
+      </figure>
+      <figure class="side-polaroid sp-right" aria-hidden="true">
+        <img src="assets/memory-celebration.jpg" alt="" loading="lazy" decoding="async">
+        <figcaption>Midnight 2027</figcaption>
+      </figure>
+
+      <div class="screen-inner finale-layout">
+        <p class="kawaii-pill pill-night">happy new year wish &#10022; &hearts;</p>
+
+        <div class="year-big" aria-hidden="true">2027</div>
+
+        <h2 id="finale-heading" class="finale-title">
+          Happy New Year 2027,<br>
+          <span class="pastel-shimmer" id="finale-to">Hayati 🥀🤍</span>
+        </h2>
+
+        <p class="finale-copy" id="finale-msg">
+          Thank you for filling my 2026 with the sweetest laughs, warmest chaos, and prettiest memories. Wishing you the softest, happiest, most magical 2027.
+        </p>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn-pink" id="btn-hug">
+            <span aria-hidden="true">&hearts;</span>
+            <span id="hug-text">Send a Hug</span>
+            <span class="hug-num" id="hug-num">0</span>
+          </button>
+          <button type="button" class="btn btn-night" id="btn-fireworks">
+            <span aria-hidden="true">&#10022;</span>
+            <span>Light Fireworks</span>
+          </button>
+        </div>
+
+        <button type="button" class="replay-link" id="btn-replay">watch again from start</button>
+        <p class="brand-foot">made with love by <strong id="brand-name">SaklinCodes Gifts</strong></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Soft Pastel Photo Zoom Lightbox -->
+  <div class="photo-modal" id="photo-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close photo">&times;</button>
+      <img id="modal-img" src="" alt="">
+      <div class="modal-body">
+        <span class="modal-date" id="modal-date"></span>
+        <h3 id="modal-title"></h3>
+        <p id="modal-note"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimal 4-Dot Progress Indicator -->
+  <nav class="dot-nav" aria-label="Wish progress">
+    <button type="button" class="dot is-active" data-go="0" aria-label="Cover"></button>
+    <button type="button" class="dot" data-go="1" aria-label="Memories"></button>
+    <button type="button" class="dot" data-go="2" aria-label="Letter"></button>
+    <button type="button" class="dot" data-go="3" aria-label="2027 Wish"></button>
+  </nav>
+
+  <!-- Background Music: tries instant autoplay on open + fallback on first touch -->
+  <audio id="bg-music" src="assets/until%20I%20found%20you.mp3" preload="auto" autoplay loop playsinline></audio>
+
+  <!-- Cute Floating Music Toggle Pill -->
+  <button
+    type="button"
+    id="btn-music"
+    class="music-pill"
+    aria-pressed="false"
+    aria-label="Play background music"
+  >
+    <span class="eq-bars" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </span>
+    <span class="music-text" id="music-text">Play Song</span>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
